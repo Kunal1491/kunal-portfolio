@@ -23,7 +23,7 @@ data/
   portfolio.ts                # Centralized personal info, skills, experience, education
   site-config.ts              # Configurable canonical URL, SEO defaults, and resume settings
 lib/
-  resume.ts                   # Server-side check for public/Kunal-Nikam-Resume.pdf
+  resume.ts                   # Server-side check for public/resume.pdf
 public/
   images/                     # Place personal/visual images here if needed later
 ```
@@ -45,10 +45,10 @@ Open [http://localhost:3000](http://localhost:3000) in your browser.
 Place your resume PDF at:
 
 ```text
-public/Kunal-Nikam-Resume.pdf
+public/resume.pdf
 ```
 
-The **Download Resume** buttons in the navigation bar, hero section, and contact card automatically appear once `public/Kunal-Nikam-Resume.pdf` exists on disk, and remain gracefully hidden until then. You can also toggle `resume.enabled` in `data/site-config.ts`.
+The **Download Resume** buttons in the navigation bar, hero section, and contact card automatically appear once `public/resume.pdf` exists on disk, and remain gracefully hidden until then. You can also toggle `resume.enabled` in `data/site-config.ts`.
 
 ### 2. Add Your Email & GitHub URL
 Edit `data/portfolio.ts` under `contact`:

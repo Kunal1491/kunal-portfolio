@@ -17,14 +17,14 @@ export function ResumeButton({
   }
 
   const baseClasses =
-    "inline-flex items-center justify-center gap-2 font-semibold transition-colors duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-400";
+    "inline-flex items-center justify-center gap-2 font-semibold transition-[color,background-color,border-color,box-shadow,transform] duration-200 focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-blue-400";
 
   const variantClasses: Record<
     NonNullable<ResumeButtonProps["variant"]>,
     string
   > = {
     nav: "rounded-lg border border-blue-400/35 bg-blue-500/15 px-3.5 py-2 text-xs text-blue-100 hover:bg-blue-500/25 hover:border-blue-400/60",
-    hero: "rounded-xl border border-slate-600/80 bg-navy-800/90 px-5 py-3 text-sm text-slate-100 hover:border-blue-400/70 hover:bg-navy-700",
+    hero: "rounded-xl border border-cobalt-500 bg-cobalt-600 px-5 py-3 text-sm text-white shadow-sm hover:-translate-y-0.5 hover:border-cobalt-400 hover:bg-cobalt-700 hover:shadow-md",
     card: "rounded-xl border border-slate-300 bg-white px-5 py-3 text-sm text-slate-900 shadow-xs hover:border-cobalt-600 hover:text-cobalt-600",
   };
 

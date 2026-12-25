@@ -17,7 +17,7 @@ export interface SiteConfig {
     label: string;
     /**
      * When true, the resume download CTA is rendered automatically as soon as
-     * `public/Kunal-Nikam-Resume.pdf` exists on disk.
+     * `public/resume.pdf` exists on disk.
      * Set to false to force-hide the button even if the file is present.
      */
     enabled: boolean;
@@ -36,8 +36,8 @@ export const siteConfig: SiteConfig = {
     "Portfolio of Kunal Nikam, a Senior Mobile Application Developer in Nashik, India with 7+ years of experience building scalable Android and iOS apps with React Native and Flutter.",
   locale: "en_US",
   resume: {
-    filePath: "/Kunal-Nikam-Resume.pdf",
-    downloadFilename: "Kunal-Nikam-Resume.pdf",
+    filePath: "/resume.pdf",
+    downloadFilename: "Kunal_Nikam_Resume.pdf",
     label: "Download Resume",
     enabled: true,
   },
